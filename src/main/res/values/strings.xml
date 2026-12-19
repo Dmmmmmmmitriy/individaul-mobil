@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Airlines</string>
+    <string name="drawer_open">Открыть меню категорий</string>
+    <string name="drawer_close">Закрыть меню категорий</string>
+    <string name="open_detail">Открыть детализацию</string>
+    <string name="list_hint">Тап по строке — дополнительная информация. Долгое нажатие на строку — детализация. Кнопки "Номер борта" и "Модель" сортируют список по выбранному параметру.</string>
+    <string name="back">Назад</string>
+</resources>
